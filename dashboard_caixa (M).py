@@ -17,7 +17,7 @@ def _h(s): return hashlib.sha256(s.encode()).hexdigest()
 CLIENTES = {
     "demo_pro": {
         "senha_hash": _h("demo456"), "nome": "Empresa Demo Pro",
-        "sheet_url": "https://docs.google.com/spreadsheets/d/12niquKcUF-_gZPpJWUVJu2OKddUzOnBriGEe1KPcWG8/export?format=csv&gid=0",
+        "sheet_url": "https://docs.google.com/spreadsheets/d/1PbRowpdq9ejJ7DH9__Ligo3gbBAzkZGvUP_3nim8B4Q/export?format=csv&gid=0",
         "cor": "#16a34a", "plano": "profissional", "meta_mensal": 0,
     },
     # "cliente_real": {
